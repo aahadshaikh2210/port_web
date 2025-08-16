@@ -1,0 +1,255 @@
+.portfolio_background{
+	height: 600px;
+	width: 100%;
+	float: left;
+/*	background-color: green;*/
+	background-image: url('https://img.freepik.com/premium-photo/dramatic-black-white-capture-lone-tree-field-evoking-solitude-calm_934877-8424.jpg?ga=GA1.1.1764104722.1725453168&semt=ais_hybrid');
+	background-size: 100% 100%;
+
+}
+.main_manu{
+	height: 100px;
+	width: 100%;
+	float: left;
+	border-bottom:3px red solid;
+/*	background-color: yellow;*/
+/*	text-align: center;*/
+}
+.name_div{
+	height: 100%;
+	width: 40%;
+	float: left;
+/*	background-color: pink;*/
+    
+}
+.home{
+	height: 100%;
+	width: 60%;
+	float: left;
+/*	background-color: white;*/
+}
+
+.home button{
+display: none;
+}
+
+	
+
+
+
+
+.home ul{
+	display: inline-block;
+
+	
+}
+.home ul li{
+	display: inline-block;
+	margin-left: 25px;
+	font-size: 20px;
+	margin-top: 20px;
+	font-weight: bold;
+	color: white;
+}
+.my_info{
+	height: 350px;
+	width: 40%;
+	float: left;
+	margin-left: 5%;
+	margin-top: 100px;
+
+/*	background-color: yellow;*/
+
+}
+
+.my_info p i{
+	font-size: 40px;
+	margin-left: 20px;
+	float: left;
+	color: red;
+
+}
+.my_image{
+	height: 400px;
+	width: 40%;
+	margin-top: 100px;
+	float: left;
+	margin-left: 10%;
+/*	border:3px red solid;*/
+	box-sizing:border-box;
+	border-top: 3px dotted red;
+/*	border-left: 3px dotted white;*/
+/*	border-radius:100px;*/
+/*	background-color: pink;*/
+}
+  @media(max-width:600px){
+  	.portfolio_background{
+  		height:auto;
+  	}
+  	     .my_info{
+  	     	width:80%;
+  	     }
+     
+       .my_image{
+       	width: 100%;
+       }
+       .home ul{
+       	display:none;
+       }
+       .home button{
+       	display:inline-block;
+       }
+       .portfolio_background2{
+       	height: auto;
+          }
+       	.main_head{
+       		width: 100%;
+       	}
+       
+       .Education1{
+       	width: 100%;
+       	height: auto;
+       }
+       .Education1 h1{
+       	width: 80%;
+       	height: auto;
+         }
+         .Education1 p{
+         	width: 80%;
+         	height: auto;
+         }
+
+       .Education2{
+       	width: 100%;
+       	height: auto;
+       }
+       .Education2 h1{
+       	width: 80%;
+       	height: auto;
+         }
+         .Education2 p{
+         	width: 80%;
+         	height: auto;
+         }
+       .Education3{
+       	width: 100%;
+       	height: auto;
+       }
+         .Education3 h1{
+       	width: 80%;
+       	height: auto;
+         }
+         .Education3 p{
+         	width: 80%;
+         	height: auto;
+         }
+  }
+
+   .portfolio_background2{
+   	height: 600px;
+   	width: 100%;
+   	float: left;
+   	background-color: yellow;
+   	background: linear-gradient(to right,#060701,#6d676d );
+
+   }
+   .main_head{
+   	height: 200px;
+   	width: 100%;
+   	float: left;
+/*   	background-color: red;*/
+   }
+   .Education1{
+   	height: 250px;
+   	width: 25%;
+   	float: left;
+   	margin-left: 5%;
+   	margin-top: 100px;
+   	border-radius: 30px;
+   	
+   	border:2px dotted white;
+/*   	background-color: green;*/
+
+   }
+   .Education2{
+   	height: 250px;
+   	width: 25%;
+   	float: left;
+   	margin-left: 8%;
+   	margin-top: 100px;
+   	border-radius: 30px;
+   	border:2px dotted white;
+/*   	background-color: green;*/
+
+   }
+   .Education3{
+   	height: 250px;
+   	width: 25%;
+   	float: left;
+   	margin-left: 8%;
+   	margin-top: 100px;
+   	border-radius: 30px;
+   	border:2px dotted white;
+/*   	background-color: green;*/
+
+   }
+   .images_div{
+   	  height: 820px;
+   	  width: 100%;
+   	  float: left;
+   	  background-color: green;
+   	  background: linear-gradient(to right,#060701,#e0e8e8  );
+   }
+   .main_head2{
+   	height: 200px;
+   	width: 100%;
+   	float: left;
+/*   	background-color: yellow;*/
+   }
+   .imgs{
+   	height: 820px;
+   	width: 100%;
+   	float: left;
+   		background: linear-gradient(to right,#060701,#6d676d );
+/*   	background-color: yellow;*/
+   }
+   .login_div{
+   	height: 750px;
+   	width: 100%;
+   	float: left;
+   	background: linear-gradient(to right,#060701,#6d676d );
+/*   	background-color: yellow;*/
+   }
+   .main_head3{
+   	height: 200px;
+   	width: 100%;
+    float: left;
+/*    background-color: red;*/
+   }
+   .login_form{
+   	height: 450px;
+   	width: 60%;
+   	float: left;
+/*   	background-color: green;*/
+   	border-radius: 40px;
+   	margin-left: 20%;
+   	border: 3px solid red;
+   }
+   @media(max-width:600px){
+  	.login_div{
+  		height:auto;
+
+  	}
+  	.login_form{
+  		width: 100%;
+  	}
+  	.login_form {
+  		width: 100%;
+  	}
+  	.login_form input{
+  		width: 50%;
+  	}
+
+
+  	}
+
